@@ -24,13 +24,10 @@ Ensuite :
 
 ---
 
-## 2) Au quotidien
+## 2) Au quotidien (2 choses)
 
-- **`PUBLIER.bat`** : "j'ai fini un truc" -> partage + envoie sur GitHub.
-- **`SYNC.bat`** : recupere le travail des autres + envoie le tien.
-- **`DEMARRER-ROJO.bat`** : lance Rojo en arriere-plan (aucune fenetre) pour voir le jeu dans Roblox Studio.
-- **`ARRETER-ROJO.bat`** : arrete Rojo.
-- Panneau **Equipe** dans Antigravity : Publier / Synchroniser / Contexte IA.
+- **`SYNC.bat`** : recupere le travail des autres ET envoie le tien.
+- **Voir ce que les autres ont fait** : ouvre `team\TEAM_CHAT.md`.
 
 ## 3) Voir le jeu dans Roblox Studio
 
@@ -38,6 +35,7 @@ Ensuite :
 2. Ouvre Roblox Studio, ouvre ton jeu.
 3. Onglet **Plugins** -> **Rojo** -> **Connect**.
 4. Les fichiers `src/` et Studio sont maintenant relies.
+Pour arreter Rojo : double-clic sur **`ARRETER-ROJO.bat`**.
 
 ## 4) Toi (mettre a jour le depot)
 
