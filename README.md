@@ -28,12 +28,13 @@ Ensuite :
 
 - **`PUBLIER.bat`** : "j'ai fini un truc" -> partage + envoie sur GitHub.
 - **`SYNC.bat`** : recupere le travail des autres + envoie le tien.
-- **`DEMARRER-ROJO.bat`** : lance Rojo (pour voir le jeu dans Roblox Studio).
+- **`DEMARRER-ROJO.bat`** : lance Rojo en arriere-plan (aucune fenetre) pour voir le jeu dans Roblox Studio.
+- **`ARRETER-ROJO.bat`** : arrete Rojo.
 - Panneau **Equipe** dans Antigravity : Publier / Synchroniser / Contexte IA.
 
 ## 3) Voir le jeu dans Roblox Studio
 
-1. Double-clic sur **`DEMARRER-ROJO.bat`** (laisse la fenetre ouverte).
+1. Double-clic sur **`DEMARRER-ROJO.bat`** (Rojo tourne en arriere-plan, aucune fenetre).
 2. Ouvre Roblox Studio, ouvre ton jeu.
 3. Onglet **Plugins** -> **Rojo** -> **Connect**.
 4. Les fichiers `src/` et Studio sont maintenant relies.
