@@ -1,18 +1,21 @@
-# Contexte de l'equipe (a lire au debut de CHAQUE session)
+# Contexte d'equipe - a lire au debut de CHAQUE session
 
 Projet : jeu Roblox (Luau), type Tower Defense. 3 personnes, 3 PC, avec Antigravity.
 
-Le code du jeu est dans le dossier `src/` (synchronise avec Roblox Studio via Rojo).
+## AU DEBUT de chaque session (obligatoire)
+1. Recupere le travail des autres : lance `SYNC.bat`.
+2. Lis `team/CONTEXT.md` -> etat du projet + "Journal" (ce que les autres ont fait).
+
+## Le code du jeu
 - `src/ServerScriptService/` -> scripts serveur (TowerDefenseServer, MapEffectsServer)
 - `src/ReplicatedStorage/` -> configuration (TowerConfig, ZombieConfig)
 - `src/Workspace`, `src/ServerStorage` -> la carte (modeles .rbxm)
 
-Avant de coder, LIRE :
-1. `team/CONTEXT.md`  -> etat du projet, conventions, decisions.
-2. `team/TEAM_CHAT.md` -> journal : qui a fait quoi.
+## QUAND TU AS FINI une tache (obligatoire)
+1. Ajoute une ligne dans `team/CONTEXT.md`, dans la section "Journal", au format :
+   `- \`AAAA-MM-JJ HH:MM\` **TonNom** [FAIT] : description courte`
+2. Puis lance `SYNC.bat` pour l'envoyer aux 2 autres.
 
-Regles :
+## Regles
 - Tiens compte du travail deja fait par les autres. Ne refais pas ce qui existe.
-- Quand une tache est terminee, propose d'ajouter une ligne dans `team/TEAM_CHAT.md`
-  au format : `- \`AAAA-MM-JJ HH:MM\` **TonNom** [AVANCEMENT] : description`
 - Reponds toujours en francais.

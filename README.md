@@ -27,7 +27,7 @@ Ensuite :
 ## 2) Au quotidien (2 choses)
 
 - **`SYNC.bat`** : recupere le travail des autres ET envoie le tien.
-- **Voir ce que les autres ont fait** : ouvre `team\TEAM_CHAT.md`.
+- **Voir ce que les autres ont fait** : ouvre `team\CONTEXT.md`.
 
 ## 3) Voir le jeu dans Roblox Studio
 

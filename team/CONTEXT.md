@@ -20,3 +20,9 @@
 
 ## Decisions importantes
 - 
+
+## Journal (qui a fait quoi)
+<!-- L'IA ajoute une ligne ici a chaque tache terminee :
+- `AAAA-MM-JJ HH:MM` **TonNom** [FAIT] : description courte
+-->
+
