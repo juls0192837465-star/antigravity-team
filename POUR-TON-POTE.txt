@@ -1,50 +1,40 @@
-TITRE : A faire par le OWNER du jeu Roblox (UNE SEULE FOIS)
+A FAIRE PAR CHAQUE POTE (PC Windows tout neuf) - UNE SEULE FOIS
 
-BUT
-Transformer le jeu (qui est dans Roblox Studio) en DOSSIER DE FICHIERS,
-puis le mettre sur GitHub, pour que les 2 autres puissent coder avec l'IA (Antigravity).
-
-Le logiciel qui fait ca s'appelle ROJO (gratuit).
+On code a 3 sur le meme projet Roblox. Tout est deja sur GitHub.
+Chacun a le dossier en entier sur son PC, et le journal se partage tout seul.
 
 --------------------------------------------------------------------
 
-ETAPE 1 - Installer Rojo
-- Ouvrir le dossier du projet dans Antigravity (ou VS Code).
-- Onglet "Extensions" -> chercher "Rojo" -> Installer.
-- Ca installe aussi le plugin Rojo pour Roblox Studio.
+ETAPE 1 - Installer Git
+- Menu Demarrer -> taper "PowerShell" -> ouvrir.
+- Coller cette ligne :
+    winget install --id Git.Git -e --source winget
+- Fermer PUIS rouvrir PowerShell (important, sinon "git" n'est pas reconnu).
 
-ETAPE 2 - Creer le dossier du projet
-- Creer un dossier vide, par exemple : C:\Jeux\MonJeu
-- L'ouvrir dans Antigravity.
-- Ouvrir le terminal (menu Terminal > Nouveau Terminal) et taper :   rojo init
-- (Si ca dit "rojo introuvable", telecharger rojo.exe ici :
-   https://github.com/rojo-rbx/rojo/releases  ->  rojo-X.X.X-win64.zip)
+ETAPE 2 - Recuperer + installer le projet (UNE SEULE commande)
+- Dans PowerShell, coller :
+    git clone https://github.com/juls0192837465-star/antigravity-team.git "$env:USERPROFILE\Desktop\antigravity-team"; & "$env:USERPROFILE\Desktop\antigravity-team\INSTALLER.bat"
+- Ca telecharge le projet sur le Bureau (dossier "antigravity-team") et installe
+  les plugins (Antigravity + Rojo).
 
-ETAPE 3 - Relier Roblox Studio au dossier
-- Ouvrir le jeu dans Roblox Studio.
-- Onglet "Plugins" -> bouton Rojo -> Connect.
-- Dans Antigravity (terminal) :   rojo serve
-- Dans Studio : Connect. (Si les noms de boutons changent un peu, cherche l'option Rojo/Connect.)
+ETAPE 3 - Antigravity
+- Si pas deja installe : installer Antigravity.
+- Redemarrer Antigravity.
+- Dans Antigravity : "Ouvrir le dossier" -> choisir "antigravity-team" (sur le Bureau).
 
-ETAPE 4 - Sortir le jeu en fichiers
-- Avec le plugin Rojo de Studio, envoyer/synchroniser le contenu vers le dossier.
-- Verifier : les scripts apparaissent en fichiers .lua dans le dossier.
-
-ETAPE 5 - Mettre sur GitHub
-- Creer un depot "mon-jeu" sur github.com (Public).
-- Mettre le dossier dessus : soit GitHub Desktop (clics), soit double-clic sur PUSH.bat.
-- DONNER LE LIEN du depot aux 2 autres.
-- Copier aussi dans le dossier les fichiers fournis : AGENTS.md, SYNC.bat, PUBLIER.bat, dossier team\
-
-ETAPE 6 - Les 2 autres (dont juls)
-- Cloner le depot "mon-jeu" sur leur PC.
-- L'ouvrir dans Antigravity, installer Rojo, lancer "rojo serve", Connecter Studio.
-- On code a 3, avec l'IA qui lit ce que chacun a fait.
+ETAPE 4 - Voir le jeu dans Roblox Studio (optionnel)
+- Installer Roblox Studio, ouvrir le jeu.
+- Double-clic sur DEMARRER-ROJO.bat (Rojo tourne en fond, sans fenetre).
+- Dans Studio : onglet Plugins -> Rojo -> Connect.
+- Pour arreter : double-clic sur ARRETER-ROJO.bat.
 
 --------------------------------------------------------------------
 
-EN RESUME
-- 1 seule personne (le owner) fait les etapes 1 a 5, une seule fois.
-- Ensuite tout le monde a le dossier et peut coder.
-- Si un mot est different dans ton Antigravity, cherche l'option qui ressemble.
-- En cas de blocage : fais-le en partage d'ecran avec quelqu'un.
+AU QUOTIDIEN (2 choses)
+- SYNC.bat : recupere le travail des autres ET envoie le tien (avant/apres chaque tache).
+- Voir ce que les autres ont fait : ouvrir team\CONTEXT.md.
+
+L'IA Antigravity lit CONTEXT.md au debut et ecrit a la fin, toute seule.
+On ne partage PAS de compte Google (interdit) : on partage le code + le journal.
+
+EN CAS DE BLOCAGE : fais un partage d'ecran avec quelqu'un.
