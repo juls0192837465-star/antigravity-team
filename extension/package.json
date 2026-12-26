@@ -1,0 +1,51 @@
+{
+  "name": "antigravity-team",
+  "displayName": "Antigravity Team",
+  "description": "Chat d'equipe + contexte IA commun pour coder a 3 sur le meme projet Roblox, sur 3 PC differents.",
+  "version": "0.1.0",
+  "publisher": "equipe",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "antigravityTeam",
+          "title": "Equipe",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "antigravityTeam": [
+        {
+          "type": "webview",
+          "id": "antigravityTeam.sidebar",
+          "name": "Chat equipe"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "antigravityTeam.sync",
+        "title": "Equipe : Synchroniser (GitHub)"
+      },
+      {
+        "command": "antigravityTeam.publish",
+        "title": "Equipe : Publier mon avancement"
+      },
+      {
+        "command": "antigravityTeam.openLog",
+        "title": "Equipe : Ouvrir le journal"
+      }
+    ]
+  }
+}
