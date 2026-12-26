@@ -29,13 +29,17 @@ Ensuite :
 - **`SYNC.bat`** : recupere le travail des autres ET envoie le tien.
 - **Voir ce que les autres ont fait** : ouvre `team\CONTEXT.md`.
 
-## 3) Voir le jeu dans Roblox Studio
+## 3) Pour bosser - double-clic sur `DEMARRER.vbs`
 
-1. Double-clic sur **`DEMARRER-ROJO.bat`** (Rojo tourne en arriere-plan, aucune fenetre).
-2. Ouvre Roblox Studio, ouvre ton jeu.
-3. Onglet **Plugins** -> **Rojo** -> **Connect**.
-4. Les fichiers `src/` et Studio sont maintenant relies.
-Pour arreter Rojo : double-clic sur **`ARRETER-ROJO.bat`**.
+- Ca ouvre **Antigravity** et lance Rojo en arriere-plan (aucune fenetre).
+- Quand tu **fermes Antigravity**, Rojo se ferme tout seul.
+
+### Voir le jeu dans Roblox Studio
+1. Ouvre **Roblox Studio** et ton jeu.
+2. Onglet **Plugins** -> **Rojo** -> **Connect**.
+3. Les fichiers `src/` et Studio sont relies.
+
+(Besoin de Rojo sans Antigravity ? `DEMARRER-ROJO.bat` / `ARRETER-ROJO.bat`.)
 
 ## 4) Toi (mettre a jour le depot)
 

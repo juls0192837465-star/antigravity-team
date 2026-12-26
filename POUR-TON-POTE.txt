@@ -23,11 +23,13 @@ ETAPE 3 - Antigravity
 - Redemarrer Antigravity.
 - Dans Antigravity : "Ouvrir le dossier" -> choisir "antigravity-team" (sur le Bureau).
 
-ETAPE 4 - Voir le jeu dans Roblox Studio (optionnel)
+ETAPE 4 - Pour travailler (double-clic)
+- Double-clic sur DEMARRER.vbs : ca ouvre Antigravity + lance Rojo en fond (sans fenetre).
+- Quand tu fermes Antigravity, Rojo se ferme tout seul.
+
+VOIR LE JEU DANS ROBLOX STUDIO (optionnel)
 - Installer Roblox Studio, ouvrir le jeu.
-- Double-clic sur DEMARRER-ROJO.bat (Rojo tourne en fond, sans fenetre).
 - Dans Studio : onglet Plugins -> Rojo -> Connect.
-- Pour arreter : double-clic sur ARRETER-ROJO.bat.
 
 --------------------------------------------------------------------
 
