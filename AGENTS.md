@@ -16,6 +16,11 @@ Projet : jeu Roblox (Luau), type Tower Defense. 3 personnes, 3 PC, avec Antigrav
    `- \`AAAA-MM-JJ HH:MM\` **TonNom** [FAIT] : description courte`
 2. Puis lance `SYNC.bat` pour l'envoyer aux 2 autres.
 
+## AVANT CHAQUE nouvelle tache (obligatoire)
+1. Relance `SYNC.bat` (recupere ce que les 2 autres viennent de finir).
+2. Relis la fin de `team/CONTEXT.md` (le "Journal").
+3. Seulement apres, reprends ton travail en tenant compte de ces nouvelles infos.
+
 ## Regles
 - Tiens compte du travail deja fait par les autres. Ne refais pas ce qui existe.
 - Reponds toujours en francais.
