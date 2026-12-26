@@ -10,13 +10,11 @@ echo.
 where git >nul 2>nul
 if errorlevel 1 (
   echo [IMPORTANT] Git n'est pas installe.
-  echo Va sur https://git-scm.com/download/win et installe "Git for Windows", puis relance ce fichier.
-) else (
-  echo [OK] Git est installe.
+  echo Va sur https://git-scm.com/download/win et installe "Git for Windows".
 )
 
 echo.
-echo --- 1) Installation du plugin (extension) ---
+echo --- 1) Plugin Antigravity ---
 set "EXTDIR=%~dp0extension"
 set "NAME=equipe.antigravity-team-0.1.0"
 set FOUND=0
@@ -28,34 +26,29 @@ for %%D in (
   "%USERPROFILE%\.cursor\extensions"
 ) do (
   if exist "%%~D" (
-    echo Copie du plugin vers : %%~D
+    echo Copie vers : %%~D
     xcopy "%EXTDIR%" "%%~D\%NAME%\" /E /I /Y >nul
     set FOUND=1
   )
 )
 
 if "!FOUND!"=="0" (
-  echo.
-  echo [INFO] Aucun dossier d'extensions connu trouve.
-  echo Ouvre Antigravity, menu Extensions, "..." puis "Install from VSIX".
-  echo Si besoin, demande de l'aide a ton equipier.
+  echo [INFO] Dossier d'extensions introuvable :
+  echo Ouvre Antigravity, Extensions, "..." puis "Install from VSIX".
 )
 
 echo.
-echo --- 2) Preparation de ton dossier de projet ---
-echo.
-set /p GAME=Dossier du projet Roblox (ex: C:\Jeux\MonJeu) - vide = passer : 
-
-if not "!GAME!"=="" (
-  if not exist "!GAME!" mkdir "!GAME!"
-  echo Copie des fichiers d'equipe dans !GAME! ...
-  xcopy "%~dp0kit\*" "!GAME!\" /E /I /Y >nul
-  echo Fait. Ouvre ensuite ce dossier dans Antigravity.
+echo --- 2) Plugin Rojo pour Roblox Studio ---
+if exist "%~dp0tools\rojo.exe" (
+  "%~dp0tools\rojo.exe" plugin install
+) else (
+  echo [INFO] tools\rojo.exe absent, etape ignoree.
 )
 
 echo.
 echo ============================================================
 echo   Termine ! Redemarre Antigravity.
+echo   Ensuite : ouvre CE dossier comme projet dans Antigravity.
 echo ============================================================
 echo.
 pause

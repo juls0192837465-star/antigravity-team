@@ -1,0 +1,8 @@
+{
+  "className": "BloomEffect",
+  "properties": {
+    "Size": 18.0,
+    "Threshold": 1.1200000047683716,
+    "Intensity": 0.2800000011920929
+  }
+}

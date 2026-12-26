@@ -1,0 +1,50 @@
+TITRE : A faire par le OWNER du jeu Roblox (UNE SEULE FOIS)
+
+BUT
+Transformer le jeu (qui est dans Roblox Studio) en DOSSIER DE FICHIERS,
+puis le mettre sur GitHub, pour que les 2 autres puissent coder avec l'IA (Antigravity).
+
+Le logiciel qui fait ca s'appelle ROJO (gratuit).
+
+--------------------------------------------------------------------
+
+ETAPE 1 - Installer Rojo
+- Ouvrir le dossier du projet dans Antigravity (ou VS Code).
+- Onglet "Extensions" -> chercher "Rojo" -> Installer.
+- Ca installe aussi le plugin Rojo pour Roblox Studio.
+
+ETAPE 2 - Creer le dossier du projet
+- Creer un dossier vide, par exemple : C:\Jeux\MonJeu
+- L'ouvrir dans Antigravity.
+- Ouvrir le terminal (menu Terminal > Nouveau Terminal) et taper :   rojo init
+- (Si ca dit "rojo introuvable", telecharger rojo.exe ici :
+   https://github.com/rojo-rbx/rojo/releases  ->  rojo-X.X.X-win64.zip)
+
+ETAPE 3 - Relier Roblox Studio au dossier
+- Ouvrir le jeu dans Roblox Studio.
+- Onglet "Plugins" -> bouton Rojo -> Connect.
+- Dans Antigravity (terminal) :   rojo serve
+- Dans Studio : Connect. (Si les noms de boutons changent un peu, cherche l'option Rojo/Connect.)
+
+ETAPE 4 - Sortir le jeu en fichiers
+- Avec le plugin Rojo de Studio, envoyer/synchroniser le contenu vers le dossier.
+- Verifier : les scripts apparaissent en fichiers .lua dans le dossier.
+
+ETAPE 5 - Mettre sur GitHub
+- Creer un depot "mon-jeu" sur github.com (Public).
+- Mettre le dossier dessus : soit GitHub Desktop (clics), soit double-clic sur PUSH.bat.
+- DONNER LE LIEN du depot aux 2 autres.
+- Copier aussi dans le dossier les fichiers fournis : AGENTS.md, SYNC.bat, PUBLIER.bat, dossier team\
+
+ETAPE 6 - Les 2 autres (dont juls)
+- Cloner le depot "mon-jeu" sur leur PC.
+- L'ouvrir dans Antigravity, installer Rojo, lancer "rojo serve", Connecter Studio.
+- On code a 3, avec l'IA qui lit ce que chacun a fait.
+
+--------------------------------------------------------------------
+
+EN RESUME
+- 1 seule personne (le owner) fait les etapes 1 a 5, une seule fois.
+- Ensuite tout le monde a le dossier et peut coder.
+- Si un mot est different dans ton Antigravity, cherche l'option qui ressemble.
+- En cas de blocage : fais-le en partage d'ecran avec quelqu'un.
