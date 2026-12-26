@@ -13,9 +13,10 @@ ETAPE 1 - Installer Git
 
 ETAPE 2 - Recuperer + installer le projet (UNE SEULE commande)
 - Dans PowerShell, coller :
-    git clone https://github.com/juls0192837465-star/antigravity-team.git "$env:USERPROFILE\Desktop\antigravity-team"; & "$env:USERPROFILE\Desktop\antigravity-team\INSTALLER.bat"
+    $d = [Environment]::GetFolderPath('Desktop'); git clone https://github.com/juls0192837465-star/antigravity-team.git "$d\antigravity-team"; & "$d\antigravity-team\INSTALLER.bat"
 - Ca telecharge le projet sur le Bureau (dossier "antigravity-team") et installe
   les plugins (Antigravity + Rojo).
+- (Le "$d" detecte tout seul le vrai Bureau, meme avec OneDrive / "Bureau".)
 
 ETAPE 3 - Antigravity
 - Si pas deja installe : installer Antigravity.

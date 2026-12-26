@@ -15,7 +15,7 @@ Ce dossier = 1 seul depot GitHub qui contient TOUT :
 PowerShell :
 
 ```powershell
-git clone https://github.com/juls0192837465-star/antigravity-team.git "$env:USERPROFILE\Desktop\antigravity-team"; & "$env:USERPROFILE\Desktop\antigravity-team\INSTALLER.bat"
+$d = [Environment]::GetFolderPath('Desktop'); git clone https://github.com/juls0192837465-star/antigravity-team.git "$d\antigravity-team"; & "$d\antigravity-team\INSTALLER.bat"
 ```
 
 Ensuite :
