@@ -26,10 +26,12 @@ C'est tout, rien d'autre a installer.
 
 ---
 
-## 2) Au quotidien (2 choses)
+## 2) Au quotidien
 
-- **`SYNC.bat`** : recupere le travail des autres ET envoie le tien.
+- **Pour bosser : double-clic sur `DEMARRER.vbs`.**
+  - Il **recupere** le travail des autres a l'ouverture, et l'**envoie** quand tu fermes Antigravity.
 - **Voir ce que les autres ont fait** : ouvre `team\CONTEXT.md`.
+- (`SYNC.bat` : seulement pour forcer un envoi/recu a la main si besoin.)
 
 ## 3) Pour bosser - double-clic sur `DEMARRER.vbs`
 
