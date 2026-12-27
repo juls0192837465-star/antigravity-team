@@ -1,0 +1,25 @@
+{
+  "name": "antigravity-team",
+  "displayName": "Equipe Antigravity",
+  "version": "1.0.0",
+  "description": "Travail a plusieurs sur le meme projet. Partage le contexte entre les PC via team/CONTEXT.md : l'IA lit le travail des autres au debut, ecrit ce qu'elle a fait a la fin, et synchronise tout automatiquement via Git. Pour une equipe de 3 personnes sur 3 PC.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Synchronise mon travail avec l'equipe",
+    "Qu'est-ce que les autres ont fait ?",
+    "Installe le projet de l'equipe sur ce PC"
+  ],
+  "author": {
+    "name": "juls"
+  },
+  "keywords": [
+    "equipe",
+    "team",
+    "partage",
+    "contexte",
+    "git",
+    "sync",
+    "roblox",
+    "collaboration"
+  ]
+}
