@@ -2,26 +2,23 @@ A FAIRE PAR CHAQUE POTE (PC Windows tout neuf) - UNE SEULE FOIS
 
 On code a 3 sur le meme projet Roblox. Tout est deja sur GitHub.
 Chacun a le dossier en entier sur son PC, et le journal se partage tout seul.
+Il te faut juste ANTIGRAVITY : le reste s'installe tout seul.
 
 --------------------------------------------------------------------
 
-ETAPE 1 - Installer Git
-- Menu Demarrer -> taper "PowerShell" -> ouvrir.
-- Coller cette ligne :
-    winget install --id Git.Git -e --source winget
-- Fermer PUIS rouvrir PowerShell (important, sinon "git" n'est pas reconnu).
+ETAPE 1 - Telecharger le projet (RIEN a installer)
+- Va sur : https://github.com/juls0192837465-star/antigravity-team
+- Bouton vert "Code" -> "Download ZIP".
+- Clic droit sur le ZIP -> "Extraire tout..." (mets-le sur le Bureau).
 
-ETAPE 2 - Recuperer + installer le projet (UNE SEULE commande)
-- Dans PowerShell, coller :
-    $d = [Environment]::GetFolderPath('Desktop'); git clone https://github.com/juls0192837465-star/antigravity-team.git "$d\antigravity-team"; & "$d\antigravity-team\INSTALLER.bat"
-- Ca telecharge le projet sur le Bureau (dossier "antigravity-team") et installe
-  les plugins (Antigravity + Rojo).
-- (Le "$d" detecte tout seul le vrai Bureau, meme avec OneDrive / "Bureau".)
+ETAPE 2 - Tout installer (double-clic)
+- Dans le dossier extrait : double-clic sur INSTALLER.bat.
+  Il installe Git tout seul (si besoin) + les plugins. Laisse-le finir.
 
 ETAPE 3 - Antigravity
 - Si pas deja installe : installer Antigravity.
 - Redemarrer Antigravity.
-- Dans Antigravity : "Ouvrir le dossier" -> choisir "antigravity-team" (sur le Bureau).
+- Dans Antigravity : "Ouvrir le dossier" -> choisir le dossier extrait.
 
 ETAPE 4 - Pour travailler (double-clic)
 - Double-clic sur DEMARRER.vbs : ca ouvre Antigravity + lance Rojo en fond (sans fenetre).

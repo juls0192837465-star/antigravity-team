@@ -10,17 +10,19 @@ Ce dossier = 1 seul depot GitHub qui contient TOUT :
 
 ---
 
-## 1) Installer (tes potes) - UNE SEULE commande
+## 1) Tes potes - RIEN a installer (juste Antigravity)
 
-PowerShell :
+1. Va sur **https://github.com/juls0192837465-star/antigravity-team**
+2. Bouton vert **Code** -> **Download ZIP**.
+3. Clic droit sur le ZIP telecharge -> **Extraire tout...** (mets-le sur le Bureau).
+4. Dans le dossier extrait : double-clic sur **`INSTALLER.bat`**.
+   Il installe Git tout seul (si besoin) + les plugins.
+5. Redemarre **Antigravity** -> **Ouvrir le dossier** -> ce dossier.
 
-```powershell
-$d = [Environment]::GetFolderPath('Desktop'); git clone https://github.com/juls0192837465-star/antigravity-team.git "$d\antigravity-team"; & "$d\antigravity-team\INSTALLER.bat"
-```
+C'est tout, rien d'autre a installer.
 
-Ensuite :
-1. Redemarre **Antigravity**.
-2. Dans Antigravity : **Ouvrir le dossier** `antigravity-team`.
+> Alternative (si Git est deja present) :
+> `$d = [Environment]::GetFolderPath('Desktop'); git clone https://github.com/juls0192837465-star/antigravity-team.git "$d\antigravity-team"; & "$d\antigravity-team\INSTALLER.bat"`
 
 ---
 
